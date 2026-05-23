@@ -17,4 +17,8 @@ dependencies = [
     "ipywidgets>=7.6.0",
     "dtaidistance>=2.4.0",
     "pyts>=0.13.0",
+    "sktime>=0.40.1",
+    "torch>=2.12.0",
+    "python-speech-features>=0.6",
+    "pydub>=0.25.1",
 ]
